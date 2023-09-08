@@ -8,4 +8,4 @@ Obviously, when running in *offline mode*, *rpv-web* cannot display any *live RP
 
 Snapshots also create the decompiled *RPC* interface information. Therefore, you can use the decompile context menu within the *rpv-web* offline version as usual:
 
-![image](https://github.com/qtc-de/rpv-web/assets/49147108/5ece036c-9681-40bf-96d7-23dfd51ccc15)
+![image](https://github.com/qtc-de/rpv-web/assets/49147108/7c6d1937-6747-4bac-8987-991046c8d202)
