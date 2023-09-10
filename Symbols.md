@@ -59,7 +59,7 @@ Adding a path during runtime can be done by using the appropriate section from t
 ```console
 C:\> mkdir Symbols
 C:\> cd "C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\"
-C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\> symchk /s srv*c:\SYMBOLS*https://msdl.microsoft.com/download/symbols C:\Windows\System32\*.dll
+C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\> .\symchk.exe /s srv*c:\SYMBOLS*https://msdl.microsoft.com/download/symbols C:\Windows\System32\*.dll
 ```
 
 Notice that this will require quite some time and free disk space. Depending on the speed of your internet connection, the download probably takes about an hour and several *GB* free disk space are required.
