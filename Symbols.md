@@ -50,3 +50,16 @@ Adding a path during runtime can be done by using the appropriate section from t
 ![image](https://github.com/qtc-de/rpv-web/assets/49147108/6ef208e8-d50f-4a4f-8c2d-56a30e3bfd35)
 
 *PDB* symbol resolving is not supported when running in *offline mode*. However, snapshots that were created with a *PDB* path being configured contain all symbol information that could be resolved when creating the snapshot.
+
+
+### Getting Symbols
+
+*Microsoft* provides symbols for their own executables that are shipped with the operating system. They can be downloaded from the *Microsoft symbol server*. The probably easiest way to do this is to install the most recent *Windows SDK*, which ships a tool called `symchk.exe`. The following commands (copied from [itm4n's](https://infosec.exchange/@itm4n) [Fuzzing Windows RPC with RpcView](https://itm4n.github.io/fuzzing-windows-rpc-rpcview/) article) can be used do download symbols for all *.dll* files in `C:\Windows\System32`:
+
+```console
+C:\> mkdir Symbols
+C:\> cd "C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\"
+C:\Program Files (x86)\Windows Kits\10\Debuggers\x64\> symchk /s srv*c:\SYMBOLS*https://msdl.microsoft.com/download/symbols C:\Windows\System32\*.dll
+```
+
+Notice that this will require quite some time and free disk space. Depending on the speed of your internet connection, the download probably takes about an hour and several *GB* free disk space are required.
